@@ -27,14 +27,14 @@
 My skills:
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,figma,tailwind" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,figma,tailwind,,nextjs" />
   </a>
 </p>
 
 Working on:
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=godot,nextjs" />
+    <img src="https://skillicons.dev/icons?i=godot" />
   </a>
 </p>
 
